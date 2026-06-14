@@ -1,0 +1,23 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #111;
+}
+
+/* IMPROVES TEXT LOOK */
+h1, h2, h3 {
+  font-weight: 600;
+  color: #111;
+}
+
+button {
+  font-family: inherit;
+}
